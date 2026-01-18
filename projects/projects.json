@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Sunflix",
+    "desc": "Sunflix is a movie streaming web application that allows users to browse and watch movies. Built using React.JS and Tailwind CSS.",
+    "image": "sunflix.png",
+    "category": "react",
+    "links": {
+      "view": "https://sunflix-sooty.vercel.app/",
+      "code": "https://github.com/jyoti0804/sunflix"
+    }
+  },
+  {
+    "name": "The Fit Club",
+    "desc": "The Fit Club is a fitness-focused web application that offers workout plans, nutrition advice, and progress tracking. Built using React.JS and Shadcn UI.",
+    "image": "club.png",
+    "category": "react",
+    "links": {
+      "view": "https://the-fit-club-kohl.vercel.app/",
+      "code": "https://github.com/jyoti0804/The-Fit-Club"
+    }
+  },
+  {
+    "name": "MyAdmin Dashboard",
+    "desc": "MyAdmin Dashboard is a web application that provides an admin dashboard interface for managing various aspects of a system. Built using React.JS and MUI.",
+    "image": "dashboard.png",
+    "category": "react",
+    "links": {
+      "view": "https://my-admin-dashboard-fhah.vercel.app/sign-in",
+      "code": "https://github.com/jyoti0804/MyAdmin-Dashboard"
+    }
+  },
+  {
+    "name": "AI Chatbot Assistant",
+    "desc": "AI Chatbot Assistant is a web application that allows users to interact with an AI-powered chatbot. Built using Next.JS and Groq API.",
+    "image": "chatbot.png",
+    "category": "next",
+    "links": {
+      "view": "https://ai-chatbot-assistant-oqxl.vercel.app/",
+      "code": "https://github.com/jyoti0804/Ai-Chatbot-Assistant-"
+    }
+  },
+  {
+    "name": "Disruptive Doctors",
+    "desc": "Disruptive Doctors is a telemedicine platform that connects patients with doctors for online consultations. Built using React.JS.",
+    "image": "doctors.jpeg",
+    "category": "react",
+    "links": {
+      "view": "https://disruptive-doctors.com/"
+    }
+  },
+  {
+    "name": "Milieu Solar",
+    "desc": "Milieu Solar is a solar energy solutions provider website. Built using React.JS.",
+    "image": "solar.jpeg",
+    "category": "react",
+    "links": {
+      "view": "https://milieusolar.com/"
+    }
+  },
+  {
+    "name": "Lightship Clone",
+    "desc": "Lightship Clone is a web application that replicates the functionality of the Lightship platform. Built using React.JS.",
+    "image": "lightship.png",
+    "category": "react",
+    "links": {
+      "view": "https://lightship-clone-gold.vercel.app/",
+      "code": "https://github.com/jyoti0804/Lightship-Clone"
+    }
+  },
+  {
+    "name": "Fresh Fruits Store",
+    "desc": "Fresh Fruits Store is an e-commerce web application that allows users to browse and purchase fresh fruits online. Built using React.JS.",
+    "image": "fruits.png",
+    "category": "react",
+    "links": {
+      "view": "https://jyoti-fresh-fruits-store.vercel.app/",
+      "code": "https://github.com/jyoti0804/Fresh-Fruits-Store"
+    }
+  },
+  {
+    "name": "My Agent",
+    "desc": "My Agent is an AI-powered personal assistant web application that helps users manage their tasks and schedule. Built using Python and Streamlit.",
+    "image": "agent.png",
+    "category": "python",
+    "links": {
+      "view": "https://jyoti0804-my-agent-agent-app-irlpp6.streamlit.app/",
+      "code": "https://github.com/jyoti0804/my_agent"
+    }
+  }
+]
